@@ -1,0 +1,407 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1775490160731,
+  "projectRoot": "/Users/daffa/daffa/desent-challenge",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "tsconfig.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "next",
+        "version": "16.1.7",
+        "category": "fullstack"
+      },
+      {
+        "name": "react",
+        "version": "19.2.4",
+        "category": "frontend"
+      },
+      {
+        "name": "react-dom",
+        "version": "19.2.4",
+        "category": "frontend"
+      }
+    ],
+    "packageManager": "pnpm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": "pnpm build",
+    "testCommand": null,
+    "lintCommand": "pnpm lint",
+    "devCommand": "pnpm dev",
+    "scripts": {
+      "dev": "next dev --turbopack",
+      "build": "next build",
+      "start": "next start",
+      "lint": "eslint",
+      "format": "prettier --write \"**/*.{ts,tsx}\"",
+      "typecheck": "tsc --noEmit"
+    }
+  },
+  "conventions": {
+    "namingStyle": "camelCase",
+    "importStyle": "ES modules",
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "app",
+      "components",
+      "lib",
+      "public"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "app": {
+      "path": "app",
+      "purpose": "Application code",
+      "fileCount": 4,
+      "lastAccessed": 1775490160693,
+      "keyFiles": [
+        "favicon.ico",
+        "globals.css",
+        "layout.tsx",
+        "page.tsx"
+      ]
+    },
+    "components": {
+      "path": "components",
+      "purpose": "UI components",
+      "fileCount": 2,
+      "lastAccessed": 1775490160693,
+      "keyFiles": [
+        "theme-provider.tsx"
+      ]
+    },
+    "hooks": {
+      "path": "hooks",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1775490160695,
+      "keyFiles": []
+    },
+    "lib": {
+      "path": "lib",
+      "purpose": "Library code",
+      "fileCount": 2,
+      "lastAccessed": 1775490160696,
+      "keyFiles": [
+        "utils.ts"
+      ]
+    },
+    "public": {
+      "path": "public",
+      "purpose": "Public files",
+      "fileCount": 1,
+      "lastAccessed": 1775490160697,
+      "keyFiles": []
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "components/configurator/item-selector.tsx",
+      "accessCount": 17,
+      "lastAccessed": 1775495449391,
+      "type": "file"
+    },
+    {
+      "path": "app/page.tsx",
+      "accessCount": 15,
+      "lastAccessed": 1775495542466,
+      "type": "file"
+    },
+    {
+      "path": "data/furniture.ts",
+      "accessCount": 12,
+      "lastAccessed": 1775495496907,
+      "type": "file"
+    },
+    {
+      "path": "components/configurator/workspace-canvas.tsx",
+      "accessCount": 10,
+      "lastAccessed": 1775495522195,
+      "type": "file"
+    },
+    {
+      "path": "components/configurator/checkout-sheet.tsx",
+      "accessCount": 9,
+      "lastAccessed": 1775495537948,
+      "type": "file"
+    },
+    {
+      "path": "components/configurator/summary-bar.tsx",
+      "accessCount": 8,
+      "lastAccessed": 1775495540000,
+      "type": "file"
+    },
+    {
+      "path": "hooks/use-workspace.ts",
+      "accessCount": 7,
+      "lastAccessed": 1775495505777,
+      "type": "file"
+    },
+    {
+      "path": "components/configurator/item-card.tsx",
+      "accessCount": 7,
+      "lastAccessed": 1775495539093,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 6,
+      "lastAccessed": 1775495016327,
+      "type": "directory"
+    },
+    {
+      "path": "app/layout.tsx",
+      "accessCount": 6,
+      "lastAccessed": 1775495394869,
+      "type": "file"
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "accessCount": 4,
+      "lastAccessed": 1775490926870,
+      "type": "file"
+    },
+    {
+      "path": "app/globals.css",
+      "accessCount": 4,
+      "lastAccessed": 1775494922468,
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "accessCount": 3,
+      "lastAccessed": 1775494922269,
+      "type": "file"
+    },
+    {
+      "path": "components/ui/badge.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1775494941911,
+      "type": "file"
+    },
+    {
+      "path": "components/ui/card.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1775494942582,
+      "type": "file"
+    },
+    {
+      "path": "components/ui/sheet.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1775494942988,
+      "type": "file"
+    },
+    {
+      "path": "components/ui/tabs.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1775494943112,
+      "type": "file"
+    },
+    {
+      "path": "components/furniture/index.ts",
+      "accessCount": 3,
+      "lastAccessed": 1775495396569,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "accessCount": 3,
+      "lastAccessed": 1775495674091,
+      "type": "file"
+    },
+    {
+      "path": "components.json",
+      "accessCount": 2,
+      "lastAccessed": 1775490425634,
+      "type": "file"
+    },
+    {
+      "path": "components/furniture",
+      "accessCount": 2,
+      "lastAccessed": 1775490942109,
+      "type": "directory"
+    },
+    {
+      "path": "components/furniture/desks/standing-desk.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1775494934343,
+      "type": "file"
+    },
+    {
+      "path": "components/furniture/desks/classic-desk.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1775494934548,
+      "type": "file"
+    },
+    {
+      "path": "components/furniture/desks/l-shaped-desk.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1775494934779,
+      "type": "file"
+    },
+    {
+      "path": "components/furniture/chairs/ergonomic-chair.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1775494935250,
+      "type": "file"
+    },
+    {
+      "path": "components/furniture/chairs/executive-chair.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1775494935363,
+      "type": "file"
+    },
+    {
+      "path": "components/furniture/chairs/minimal-stool.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1775494935412,
+      "type": "file"
+    },
+    {
+      "path": "components/furniture/accessories/monitor.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1775494937831,
+      "type": "file"
+    },
+    {
+      "path": "components/furniture/accessories/lamp.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1775494938067,
+      "type": "file"
+    },
+    {
+      "path": "components/furniture/accessories/plant.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1775494938537,
+      "type": "file"
+    },
+    {
+      "path": "components/furniture/accessories/keyboard.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1775494939259,
+      "type": "file"
+    },
+    {
+      "path": "components/furniture/accessories/headphone-stand.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1775494939549,
+      "type": "file"
+    },
+    {
+      "path": "components/ui/separator.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1775494942859,
+      "type": "file"
+    },
+    {
+      "path": "components/ui/scroll-area.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1775494942915,
+      "type": "file"
+    },
+    {
+      "path": "lib/utils.ts",
+      "accessCount": 2,
+      "lastAccessed": 1775495396764,
+      "type": "file"
+    },
+    {
+      "path": "tsconfig.json",
+      "accessCount": 2,
+      "lastAccessed": 1775495396874,
+      "type": "file"
+    },
+    {
+      "path": "next.config.mjs",
+      "accessCount": 1,
+      "lastAccessed": 1775490192827,
+      "type": "file"
+    },
+    {
+      "path": "components/theme-provider.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1775490196597,
+      "type": "file"
+    },
+    {
+      "path": ".prettierrc",
+      "accessCount": 1,
+      "lastAccessed": 1775490199995,
+      "type": "file"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "accessCount": 1,
+      "lastAccessed": 1775490200424,
+      "type": "file"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "accessCount": 1,
+      "lastAccessed": 1775490208562,
+      "type": "file"
+    },
+    {
+      "path": "types/furniture.ts",
+      "accessCount": 1,
+      "lastAccessed": 1775495462500,
+      "type": "file"
+    },
+    {
+      "path": "types/workspace.ts",
+      "accessCount": 1,
+      "lastAccessed": 1775495464739,
+      "type": "file"
+    },
+    {
+      "path": "lib/format.ts",
+      "accessCount": 1,
+      "lastAccessed": 1775495467370,
+      "type": "file"
+    },
+    {
+      "path": "config/canvas-positions.ts",
+      "accessCount": 1,
+      "lastAccessed": 1775495474709,
+      "type": "file"
+    },
+    {
+      "path": "components/configurator/checkout-item.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1775495482340,
+      "type": "file"
+    },
+    {
+      "path": "components/configurator/index.ts",
+      "accessCount": 1,
+      "lastAccessed": 1775495483251,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
